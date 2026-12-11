@@ -235,3 +235,27 @@
 .label-chip-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .label-chip-list span{padding:6px 9px;border:1px solid rgba(100,217,237,.22);border-radius:5px;color:var(--cyan);font:10px var(--mono);letter-spacing:.3px;background:rgba(100,217,237,.055)}
 @media(max-width:700px){.response-pair{grid-template-columns:1fr}.lab-tabs{overflow-x:auto;flex-wrap:nowrap}.lab-tab{white-space:nowrap;flex:0 0 auto}}
+
+
+/* Portfolio improvements: case studies and continuous learning */
+.case-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.case-card{height:100%;display:flex;flex-direction:column}
+.case-card h3{max-width:34ch}
+.case-card dl{margin:0}
+.case-card dd{font-size:13px;line-height:1.8}
+.case-link{display:inline-flex;align-self:flex-start;margin-top:auto;padding-top:20px;color:var(--cyan);font-size:11px;font-weight:700;text-decoration:none}
+.case-link:hover{text-decoration:underline}
+.learning-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:30px}
+.learning-card{display:flex;flex-direction:column;min-height:280px;padding:23px;border:1px solid var(--line);border-radius:8px;background:linear-gradient(145deg,#102741,#0a1a2d)}
+.learning-current{border-color:rgba(100,217,237,.42)}
+.learning-card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+.learning-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:9px;background:rgba(100,217,237,.09);color:var(--cyan);font:700 14px var(--mono)}
+.learning-status{font:9px var(--mono);letter-spacing:1px;color:#7ce2bd;border:1px solid rgba(124,226,189,.3);border-radius:30px;padding:6px 9px}
+.learning-planned{color:#a7bad0;border-color:#38516b}
+.learning-card h3{font-size:19px;margin:8px 0}
+.learning-card p{font-size:12.5px;line-height:1.8;color:#a9bfd5}
+.learning-topics{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
+.learning-topics span{font:10px var(--mono);padding:6px 8px;border:1px solid #2e5069;border-radius:4px;color:#cfe3f3}
+.learning-card .learning-footnote{margin:16px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:10px;color:#91a9c2}
+@media(max-width:900px){.learning-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.case-grid,.learning-grid{grid-template-columns:1fr}.case-card{padding:20px}.learning-card{min-height:0}.nav a[href="#learning"]{display:none}}

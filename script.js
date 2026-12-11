@@ -143,7 +143,7 @@ tabs.forEach((tab, index) => {
     }
   });
 });
-activateTab('video');
+activateTab('text-compare');
 
 // ---------------------------------------------------------------------------
 // Annotation Lab: cases (choose -> write your reasoning -> reveal the model answer)

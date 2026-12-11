@@ -159,7 +159,7 @@ function updateScore() {
   labState.forEach(state => {
     if (state.answered) { answered++; if (state.firstTryCorrect) right++; }
   });
-  labScore.textContent = 'FIRST-TRY SCORE ' + right + ' / ' + labCases.length + (answered === labCases.length ? ' · COMPLETE' : '');
+  labScore.textContent = 'FIRST-TRY SCORE ' + right + ' / ' + labCases.length + ' · ' + answered + ' ANSWERED' + (answered === labCases.length ? ' · COMPLETE' : '');
 }
 
 function buildJustify(caseEl, id) {

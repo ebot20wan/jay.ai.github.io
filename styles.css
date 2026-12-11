@@ -258,4 +258,4 @@
 .learning-topics span{font:10px var(--mono);padding:6px 8px;border:1px solid #2e5069;border-radius:4px;color:#cfe3f3}
 .learning-card .learning-footnote{margin:16px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:10px;color:#91a9c2}
 @media(max-width:900px){.learning-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:680px){.case-grid,.learning-grid{grid-template-columns:1fr}.case-card{padding:20px}.learning-card{min-height:0}.nav a[href="#learning"]{display:none}}
+@media(max-width:680px){.case-grid,.learning-grid{grid-template-columns:1fr}.case-card{padding:20px}.learning-card{min-height:0}}

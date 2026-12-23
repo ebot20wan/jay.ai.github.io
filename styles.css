@@ -271,3 +271,5 @@ h1,h2,h3,.brand-mark,.metric strong,.credential-count strong,.large-copy{font-fa
 .portrait-frame{border:3px solid #fff;box-shadow:12px 12px 0 var(--cyan)}
 .nav{gap:20px}.nav a{white-space:nowrap;font-size:10.5px}.nav .nav-cta{white-space:nowrap}.brand-label{letter-spacing:.06em;font-size:8px}
 @media(max-width:1180px){.nav{gap:14px}.nav a{font-size:10px}}
+@media(min-width:1101px){.certificate-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.learning-strip{padding-top:56px;padding-bottom:30px}.learning-line{max-width:820px;color:var(--muted);font-size:15px;line-height:1.7;margin:10px 0 0}.learning-line strong{color:var(--text)}

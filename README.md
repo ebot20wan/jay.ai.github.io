@@ -35,7 +35,7 @@ Live site: https://ebot20wan.github.io/jay.ai.github.io/
 
 ## Accuracy and privacy notes
 
-- The 30,000 successful video annotations, 91% reported accuracy, and 1,447 passed music-annotated songs are reproduced from the supplied resume.
+- The 38,000+ video annotations, 92% reported accuracy, 1,450 annotated songs, and 99% music quality assurance are reproduced from the supplied resume.
 - The Micro1 skills are reproduced from the talent portal screenshot supplied by Jay. This portfolio does not claim to be an official Micro1 certificate.
 - The Annotation Lab activities are self-created practice demonstrations. They are not presented as confidential client deliverables or actual production task records.
 - Anything a visitor types into the Lab stays in their browser. Nothing is sent anywhere or stored.
